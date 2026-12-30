@@ -1,0 +1,21 @@
+plan_id,plan_name,category,monthly_fee,max_capacity,active_members,trainer_included
+PL01,Basic Plan 1,Basic,900,180,132,No
+PL02,Basic Plan 2,Basic,1000,180,132,No
+PL03,Basic Plan 3,Basic,1100,180,132,No
+PL04,Basic Plan 4,Basic,1200,180,132,No
+PL05,Basic Plan 5,Basic,1300,180,132,No
+PL06,Standard Plan 1,Standard,1200,150,118,No
+PL07,Standard Plan 2,Standard,1300,150,118,No
+PL08,Standard Plan 3,Standard,1400,150,118,No
+PL09,Standard Plan 4,Standard,1500,150,118,No
+PL10,Standard Plan 5,Standard,1600,150,118,No
+PL11,Premium Plan 1,Premium,1600,100,82,No
+PL12,Premium Plan 2,Premium,1700,100,82,Yes
+PL13,Premium Plan 3,Premium,1800,100,82,No
+PL14,Premium Plan 4,Premium,1900,100,82,Yes
+PL15,Premium Plan 5,Premium,2000,100,82,No
+PL16,Personal Training Plan 1,Personal Training,2400,60,43,Yes
+PL17,Personal Training Plan 2,Personal Training,2500,60,43,Yes
+PL18,Personal Training Plan 3,Personal Training,2600,60,43,Yes
+PL19,Personal Training Plan 4,Personal Training,2700,60,43,Yes
+PL20,Personal Training Plan 5,Personal Training,2800,60,43,Yes
